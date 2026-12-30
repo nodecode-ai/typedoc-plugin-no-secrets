@@ -1,0 +1,25 @@
+{
+  "name": "typedoc-plugin-no-secrets",
+  "version": "1.0.0",
+  "description": "Stops API keys, tokens and private keys from being published in your docs. By [Nodecode](https://nodecode.ai/cyber).",
+  "keywords": ["typedoc-plugin", "typedoc", "typedocplugin", "secrets", "api-key", "security", "documentation"],
+  "license": "MIT",
+  "author": "Nodecode (https://nodecode.ai)",
+  "homepage": "https://github.com/nodecode-ai/typedoc-plugin-no-secrets#readme",
+  "repository": {"type": "git", "url": "git+https://github.com/nodecode-ai/typedoc-plugin-no-secrets.git"},
+  "bugs": "https://github.com/nodecode-ai/typedoc-plugin-no-secrets/issues",
+  "type": "module",
+  "exports": {
+    ".": {"types": "./index.d.ts", "default": "./src/index.js"}
+  },
+  "types": "./index.d.ts",
+  "files": ["src", "index.d.ts"],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "peerDependencies": {"typedoc": "0.27.x || 0.28.x"},
+  "devDependencies": {
+    "typedoc": "^0.28.20",
+    "typescript": "~5.9.0"
+  }
+}
